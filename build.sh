@@ -24,6 +24,7 @@ ln -s sb_v_double_arrow $tn/double_arrow
 # These names were snarfed from other cursor themes. Apparently
 # some GUI toolkits use these. I don't know whether this is right, or
 # where to find any proper info on this though
+ln -s left_ptr $tn/default
 ln -s left_ptr_watch $tn/progress
 ln -s left_ptr_watch $tn/00000000000000020006000e7e9ffc3f
 ln -s left_ptr_watch $tn/08e8e1c95fe2fc01f976f1e063a24ccd
@@ -41,7 +42,8 @@ ln -s closedhand $tn/fcf21c00b30f7e3f83fe0dfd12e71cff
 ln -s closedhand $tn/move
 ln -s closedhand $tn/dnd-move
 ln -s closedhand $tn/dnd-none
-ln -s xterm $tn/ibeam 
+ln -s xterm $tn/ibeam
+ln -s xterm $tn/text
 ln -s watch $tn/wait
 ln -s question_arrow $tn/help
 ln -s left_ptr_watch $tn/half-busy
